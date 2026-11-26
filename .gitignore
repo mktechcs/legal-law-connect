@@ -1,0 +1,42 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+
+# Secrets (never commit)
+.env
+.env.local
+!.env.example
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Large ML files. Back them up separately (see Step 4).
+backend/ml/checkpoints/
+backend/ml/tokenized_dataset/
+backend/ml/legal_bert_model/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Large data files
+*.parquet
+kaggle_chunks/
+*.zip
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local tool folders
+.claude/
+.brud/
