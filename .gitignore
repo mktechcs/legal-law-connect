@@ -40,3 +40,5 @@ Thumbs.db
 # Local tool folders
 .claude/
 .brud/
+legal_dataset.csv
+synthetic_dataset.csv
